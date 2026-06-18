@@ -154,4 +154,3 @@ The result section shows:
 - The CNN is intentionally simple (for a small demo). You can tweak the architecture, image size, and training parameters in `train_model.py`.
 - The **severity score** is directly the model’s predicted probability that the image has pneumonia.
 - This project is **not** a medical device and must not be used for real diagnoses.
-
