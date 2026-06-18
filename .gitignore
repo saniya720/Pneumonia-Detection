@@ -1,0 +1,17 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets & local data
+.env
+uploads/
+chest_xray/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Misc
+_gc_test2.png
